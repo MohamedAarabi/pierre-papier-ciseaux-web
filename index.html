@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Pierre Papier Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pierre - Papier - Ciseaux</h1>
+  <p>Choisis un bouton : le résultat s'affiche ici et dans la console (touche F12).</p>
+
+  <div>
+    <button onclick="jouer('papier')">Papier</button>
+    <button onclick="jouer('ciseaux')">Ciseaux</button>
+    <button onclick="jouer('pierre')">Pierre</button>
+  </div>
+
+  <p>Vous : <input type="text" id="vous" readonly></p>
+  <p>Ordinateur : <input type="text" id="ordi" readonly></p>
+  <p>Résultat : <input type="text" id="resultat" readonly></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
